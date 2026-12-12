@@ -1,7 +1,7 @@
 {
   "name": "@dephub/json-layer",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Build, validate, transform, and watch JSON content layers using `@dephub/layer` with a ready-to-use CLI and programmatic APIs.",
   "types": "dist/index.d.ts",
   "main": "dist/index.js",
@@ -17,7 +17,7 @@
     "check-types": "tsc --noEmit --skipLibCheck",
     "lint": "eslint . --fix --max-warnings 0",
     "fmt": "prettier --write .",
-    "clean": "rm -rf dist .json-layer",
+    "clean": "rm -rf dist",
     "prepack": "pnpm check && pnpm build",
     "pack": "pnpm pack",
     "build": "vite build",
@@ -58,19 +58,19 @@
     "access": "public"
   },
   "dependencies": {
-    "@dephub/layer": "^1.0.10",
+    "@dephub/layer": "^1.1.9",
     "@dephub/layer-entry": "^1.0.0",
-    "@dephub/path": "^2.0.1",
-    "@dephub/read": "^1.0.5"
+    "@dephub/path-kit": "^1.0.0",
+    "@dephub/read": "^1.0.6"
   },
   "devDependencies": {
-    "@dephub/eslint-ts": "^1.0.6",
-    "@dephub/glob": "^1.0.3",
-    "@types/node": "^26.6.10",
-    "eslint": "^10.15.0",
-    "prettier": "^3.10.1",
+    "@dephub/eslint-ts": "^1.0.8",
+    "@dephub/fs-kit": "^1.0.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.2",
     "typescript": "6.0.3",
-    "vite": "^8.3.8",
+    "vite": "^8.4.2",
     "vite-plugin-dts": "^5.1.2"
   },
   "imports": {

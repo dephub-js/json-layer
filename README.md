@@ -130,7 +130,7 @@ await watcher({
 | ---------- | -------------------- |
 | **Core**   | `builder`, `watcher` |
 | **Config** | `defineConfig`       |
-| **Types**  | `LayerConfig`        |
+| **Types**  | `JsonLayerConfig`    |
 
 ---
 
@@ -140,10 +140,10 @@ await watcher({
 content/
 └── services/
     ├── tech-support/
-    │   └── custom-script-writing-automation.json
+    │   ├── custom-script-writing-automation.json
     │   └── data-encryption-privacy-solutions.json
     └── web-development/
-        └── digital-presence.json
+        ├── digital-presence.json
         └── online-store.json
 ```
 
@@ -152,13 +152,11 @@ content/
 ```text
 dist/
 └── services/
-    ├── cache/
-    │   └── timestamp.json
     ├── tech-support/
-    │   └── custom-script-writing-automation.json
+    │   ├── custom-script-writing-automation.json
     │   └── data-encryption-privacy-solutions.json
     └── web-development/
-        └── digital-presence.json
+        ├── digital-presence.json
         └── online-store.json
 ```
 

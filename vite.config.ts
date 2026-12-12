@@ -1,11 +1,11 @@
-import { glob } from '@dephub/glob';
-import { useCwd } from '@dephub/path';
+import { glob } from '@dephub/fs-kit';
+import { cwd } from '@dephub/path-kit';
 import { defineConfig } from 'vite';
 import dts from 'vite-plugin-dts';
 
-const entry = await glob(['src/**/*.ts', '!src/**/*.test.ts'], {
-  absolute: true,
-});
+import pkg from './package.json' with { type: 'json' };
+
+const entry = await glob(['src/**/*.ts', '!src/**/*.test.ts']);
 
 const dtsPlugin = dts({
   entryRoot: 'src',
@@ -36,10 +36,15 @@ export default defineConfig({
     ssr: true,
     target: 'esnext',
   },
+  define: {
+    __PKG_DESCRIPTION__: JSON.stringify(pkg.description),
+    __PKG_NAME__: JSON.stringify(pkg.name),
+    __PKG_VERSION__: JSON.stringify(pkg.version),
+  },
   plugins: [dtsPlugin],
   resolve: {
     alias: {
-      '#': useCwd('src'),
+      '#': cwd('src'),
     },
   },
 });
