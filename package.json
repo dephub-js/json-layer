@@ -1,7 +1,7 @@
 {
   "name": "@dephub/json-layer",
   "type": "module",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Build, validate, transform, and watch JSON content layers using `@dephub/layer` with a ready-to-use CLI and programmatic APIs.",
   "types": "dist/index.d.ts",
   "main": "dist/index.js",
